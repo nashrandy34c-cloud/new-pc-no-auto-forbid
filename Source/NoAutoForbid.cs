@@ -1,6 +1,7 @@
 using System;
 using HarmonyLib;
 using Verse;
+using RimWorld;
 
 namespace NoAutoForbid
 {
